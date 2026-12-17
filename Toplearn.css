@@ -1,0 +1,118 @@
+*{
+    font-family: 'b nazanin';
+}
+.siyt-header .top-menu-nav ul , .course-category-nav ul{
+    list-style-type: none;
+}
+.siyt-header .top-menu-nav a{
+    text-decoration: none;
+    color: rgb(87, 193, 223);
+    font-size: 20px;
+}
+.siyt-header .top-menu-nav a:hover , .course-category-nav a{
+    color: red;
+    opacity: 0.60;
+    text-shadow: 2px 2px 3px gray;
+}
+.siyt-header .avatar{
+    border-radius: 50%;
+}
+.top-banner .hero{
+    text-align: center;
+    font-size: larger;
+}
+.top-banner .hero .search{
+    border: none;
+    cursor: pointer;
+    background-color: transparent;
+}
+.top-banner{
+    background-image: url(banner.png);
+}
+.course-category-nav a{
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+}
+.slider{
+    text-align: center;
+}
+.slider img{
+    border-radius: 20px;
+}
+.site-mane h2:first-child{
+    border-right: 150px solid rgb(105, 183, 239);
+    line-height: 0.2;
+}
+.lastest-course h3{
+    border-bottom: 2px solid rgb(105, 183, 239);
+    width: 170px;
+}
+.course-card{
+    border: 2px solid gray;
+    width: fit-content;
+    border-radius: 5px;
+}
+.course-card img , .article-card img{
+    border-radius: 5px 5px 0px 0px;
+}
+.course-card .teacher{
+    color: rgb(96, 96, 94);
+}
+.course-card hr{
+    width: 80%;
+}
+.course-card .price{
+    direction: ltr;
+    color: rgb(74, 169, 74);
+}
+.course-card .duration{
+    color: rgb(29, 178, 215);
+}
+.course-card .price-value{
+    background-color: rgb(7, 188, 219);
+    border-radius: 20px;
+    color: black;
+}
+.article-card{
+    border: 2px solid gray;
+    border-radius: 5px;
+    width: 400px;
+    height: 400px;
+    overflow: hidden;
+}
+.footer-bottom{
+    text-align: center;
+}
+.footer-top{
+    background-image: url(footer-back.png);
+}
+.footer-top .newsletter input[type='tel'] , .footer-top .newsletter input[type='email']{
+    width: 180px;
+    height: 30px;
+    font-size: larger;
+}
+.footer-top .newsletter input[type='submit']{
+    background-color: green;
+    font-size: larger;
+    color: white;
+}
+.newsletter{
+    border: 2px dashed wheat;
+    width: fit-content;
+}
+.footer-top .trust-symbols img{
+    border-radius: 20px;
+} 
+.footer-top .social-links img{
+    border: 2px solid gray;
+    border-radius: 50%;
+    background-color: grey;
+}
+.footer-top .footer-nav ul{
+    list-style: inside;
+}
+.footer-top .footer-nav a{
+    color: white;
+    text-decoration: none;
+}
